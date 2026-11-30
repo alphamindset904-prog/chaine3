@@ -10,3 +10,4 @@
 2026-11-27 | Le braquage du coffre d'hôtel | Le Renard dérobe le contenu du coffre-fort de l'hôtel mais emporte le mauvais objet. | renard
 2026-11-28 | Le Renard saute du cinquantième étage sans parachute | Cerné au sommet d'une tour de verre, le Renard s'échappe grâce à une idée complètement idiote de Biscuit. | renard
 2026-11-29 | Le Renard braque des enchères avec une simple pancarte | Cernés dans une salle des ventes, le Renard et Biscuit s'évadent grâce à l'idée la plus bête du monde. | renard
+2026-11-30 | Le braquage du diamant bleu au musée | Le Renard dérobe le plus gros diamant du musée sous le nez de la police. | renard
