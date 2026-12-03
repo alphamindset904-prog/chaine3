@@ -13,3 +13,4 @@
 2026-11-29 | le paradoxe EPR | l'intrication et l'action fantôme
 2026-12-01 | le paradoxe de Bertrand | une corde au hasard, trois réponses
 2026-12-02 | la politique du garçon | s'arrêter au premier garçon change-t-il la proportion
+2026-12-03 | le paradoxe de Newcomb | l'oracle et les deux boîtes
