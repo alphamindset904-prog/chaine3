@@ -13,3 +13,4 @@
 2026-11-30 | Le braquage du diamant bleu au musée | Le Renard dérobe le plus gros diamant du musée sous le nez de la police. | renard
 2026-12-01 | Le braquage de la suite royale | Le Renard dérobe le coffre d'un palace mais rate tout à cause de Biscuit. | mouchoir
 2026-12-02 | Le braquage du train de l'or de nuit | Le Renard dérobe tout l'or d'un train de nuit lancé à pleine vitesse. | renard
+2026-12-03 | Le braquage de la dernière banque de campagne | Le Renard vide la plus vieille banque de campagne avec un simple sourire. | renard
