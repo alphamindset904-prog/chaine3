@@ -14,3 +14,4 @@
 2026-12-01 | Le braquage de la suite royale | Le Renard dérobe le coffre d'un palace mais rate tout à cause de Biscuit. | mouchoir
 2026-12-02 | Le braquage du train de l'or de nuit | Le Renard dérobe tout l'or d'un train de nuit lancé à pleine vitesse. | renard
 2026-12-03 | Le braquage de la dernière banque de campagne | Le Renard vide la plus vieille banque de campagne avec un simple sourire. | renard
+2026-12-04 | Le Renard cambriole le sommet de la tour de verre | Au sommet d'une tour ultra-moderne, le Renard et Biscuit dérobent une mallette blindée qui cache une surprise décevante. | mouchoir
