@@ -15,3 +15,4 @@
 2026-12-02 | la politique du garçon | s'arrêter au premier garçon change-t-il la proportion
 2026-12-03 | le paradoxe de Newcomb | l'oracle et les deux boîtes
 2026-12-04 | le paradoxe d'Épiménide | un Crétois dit que tous les Crétois mentent
+2026-12-05 | le concours de beauté de Keynes | deviner les deux tiers de la moyenne
