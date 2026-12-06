@@ -16,3 +16,4 @@
 2026-12-03 | le paradoxe de Newcomb | l'oracle et les deux boîtes
 2026-12-04 | le paradoxe d'Épiménide | un Crétois dit que tous les Crétois mentent
 2026-12-05 | le concours de beauté de Keynes | deviner les deux tiers de la moyenne
+2026-12-06 | les deux gardiens, l'honnête et le menteur | une seule question
