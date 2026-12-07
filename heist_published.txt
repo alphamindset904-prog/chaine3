@@ -17,3 +17,4 @@
 2026-12-04 | Le Renard cambriole le sommet de la tour de verre | Au sommet d'une tour ultra-moderne, le Renard et Biscuit dérobent une mallette blindée qui cache une surprise décevante. | mouchoir
 2026-12-05 | Le braquage secret du palace | Le Renard vide le coffre d'un palace sous les yeux de l'Inspecteur Mouchoir. | renard
 2026-12-06 | Le braquage secret des sous-sols interdits | Le Renard s'infiltre dans la réserve d'or sous la ville mais découvre que le coffre a déjà été vidé. | renard
+2026-12-07 | Le Renard dévalise un hôtel avec son propre gardien | Le Renard et Biscuit s'attaquent au coffre blindé d'un palace sous la garde d'un veilleur de nuit bien complice. | renard
