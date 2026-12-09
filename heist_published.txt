@@ -19,3 +19,4 @@
 2026-12-06 | Le braquage secret des sous-sols interdits | Le Renard s'infiltre dans la réserve d'or sous la ville mais découvre que le coffre a déjà été vidé. | renard
 2026-12-07 | Le Renard dévalise un hôtel avec son propre gardien | Le Renard et Biscuit s'attaquent au coffre blindé d'un palace sous la garde d'un veilleur de nuit bien complice. | renard
 2026-12-08 | Le braquage de la tour miroir | Le Renard dérobe le coffre géant d'une tour de verre sans toucher le sol. | mouchoir
+2026-12-09 | Le Renard vole une toile sans aucune valeur | Le Renard dérobe un faux tableau dans une galerie privée, mais découvre que l'opération entière n'était qu'un test de sécurité. | renard
