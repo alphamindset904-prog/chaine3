@@ -19,3 +19,4 @@
 2026-12-06 | les deux gardiens, l'honnête et le menteur | une seule question
 2026-12-08 | l'effet d'ancrage | une roue truquée qui change tes réponses
 2026-12-09 | le paradoxe de Galilée | autant de carrés que de nombres
+2026-12-10 | la perte d'information des trous noirs | l'information qui disparaît
