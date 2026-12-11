@@ -20,3 +20,4 @@
 2026-12-08 | l'effet d'ancrage | une roue truquée qui change tes réponses
 2026-12-09 | le paradoxe de Galilée | autant de carrés que de nombres
 2026-12-10 | la perte d'information des trous noirs | l'information qui disparaît
+2026-12-11 | le garçon né un mardi | un détail qui change la probabilité
