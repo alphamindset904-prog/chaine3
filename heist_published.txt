@@ -21,3 +21,4 @@
 2026-12-08 | Le braquage de la tour miroir | Le Renard dérobe le coffre géant d'une tour de verre sans toucher le sol. | mouchoir
 2026-12-09 | Le Renard vole une toile sans aucune valeur | Le Renard dérobe un faux tableau dans une galerie privée, mais découvre que l'opération entière n'était qu'un test de sécurité. | renard
 2026-12-10 | Le Renard braque le cinéma rétro | Le Renard dévalise la chambre forte cachée derrière l'écran d'un cinéma rétro mais découvre un butin inattendu. | renard
+2026-12-11 | Le Renard dévalise la vitrine d'or sans alarme | Le Renard et Biscuit s'attaquent à une joaillerie d'élite, mais l'Inspecteur Mouchoir qui les traque cache exactement le même secret nocturne. | renard
