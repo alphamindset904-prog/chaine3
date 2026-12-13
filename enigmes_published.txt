@@ -22,3 +22,4 @@
 2026-12-10 | la perte d'information des trous noirs | l'information qui disparaît
 2026-12-11 | le garçon né un mardi | un détail qui change la probabilité
 2026-12-12 | les deux dés et le sept | pourquoi sept sort le plus souvent
+2026-12-13 | le paradoxe de Russell | l'ensemble de tous les ensembles
