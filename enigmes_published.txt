@@ -24,3 +24,4 @@
 2026-12-12 | les deux dés et le sept | pourquoi sept sort le plus souvent
 2026-12-13 | le paradoxe de Russell | l'ensemble de tous les ensembles
 2026-12-14 | la bouteille et son bouchon | le prix qui piège l'intuition
+2026-12-15 | le paradoxe de Protagoras | un procès impossible
