@@ -28,3 +28,4 @@
 2026-12-15 | Le braquage bloqué par un paillasson | Le Renard dévalise une banque de quartier sans bruit, mais reste coincé dehors à cause d'un paillasson farceur. | mouchoir
 2026-12-16 | Le Renard dévalise la vente aux enchères secrète | Le Renard s'infiltre dans le coffre d'une grande vente aux enchères, mais quelqu'un a été plus rapide que lui. | mouchoir
 2026-12-17 | Le Renard dérobe le trésor des enchères | Lors d'une prestigieuse vente aux enchères, la tiare d'or disparaît mystérieusement, orchestrée par le cerveau le plus insoupçonné. | renard
+2026-12-18 | Le Renard braque un coffre avec du linge | Cernés dans le coffre d'un grand hôtel par l'Inspecteur Mouchoir, le Renard et Biscuit s'échappent grâce à un simple chariot de serviettes sales. | renard
