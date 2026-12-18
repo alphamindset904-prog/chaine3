@@ -28,3 +28,4 @@
 2026-12-16 | le jeu de l'ultimatum | refuser de l'argent gratuit
 2026-12-16 | les trois interrupteurs et l'ampoule | trouver le bon
 2026-12-17 | le problème de la maladie asiatique | le cadrage change le choix
+2026-12-18 | la suite de Collatz | un problème simple que personne ne sait résoudre
