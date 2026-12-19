@@ -29,3 +29,4 @@
 2026-12-16 | Le Renard dévalise la vente aux enchères secrète | Le Renard s'infiltre dans le coffre d'une grande vente aux enchères, mais quelqu'un a été plus rapide que lui. | mouchoir
 2026-12-17 | Le Renard dérobe le trésor des enchères | Lors d'une prestigieuse vente aux enchères, la tiare d'or disparaît mystérieusement, orchestrée par le cerveau le plus insoupçonné. | renard
 2026-12-18 | Le Renard braque un coffre avec du linge | Cernés dans le coffre d'un grand hôtel par l'Inspecteur Mouchoir, le Renard et Biscuit s'échappent grâce à un simple chariot de serviettes sales. | renard
+2026-12-19 | Le Renard vole le diamant le plus sucré | Le Renard subtilise le joyau star du musée mais découvre qu'il s'agit d'une friandise géante. | renard
