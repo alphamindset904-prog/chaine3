@@ -31,3 +31,4 @@
 2026-12-18 | Le Renard braque un coffre avec du linge | Cernés dans le coffre d'un grand hôtel par l'Inspecteur Mouchoir, le Renard et Biscuit s'échappent grâce à un simple chariot de serviettes sales. | renard
 2026-12-19 | Le Renard vole le diamant le plus sucré | Le Renard subtilise le joyau star du musée mais découvre qu'il s'agit d'une friandise géante. | renard
 2026-12-20 | Le Renard dévalise la mairie sans un sou | Le Renard et Biscuit s'introduisent dans les archives dorées de la mairie pour voler un lingot légendaire qui se révèle être une recette de gâteau. | renard
+2026-12-21 | Le Renard braque le camion blindé le plus surveillé | Le Renard dérobe le coffre d'un transporteur de fonds avant de découvrir que toute l'opération n'était qu'un test de recrutement surprise. | renard
