@@ -33,3 +33,4 @@
 2026-12-20 | Le Renard dévalise la mairie sans un sou | Le Renard et Biscuit s'introduisent dans les archives dorées de la mairie pour voler un lingot légendaire qui se révèle être une recette de gâteau. | renard
 2026-12-21 | Le Renard braque le camion blindé le plus surveillé | Le Renard dérobe le coffre d'un transporteur de fonds avant de découvrir que toute l'opération n'était qu'un test de recrutement surprise. | renard
 2026-12-22 | Le braquage du faux tableau invisible | Le Renard dérobe une toile sous les yeux de la police. | renard
+2026-12-23 | Le Renard braque la tour vide | Au sommet d'une tour de verre réputée imprenable, le Renard et Biscuit ouvrent le coffre secret pour découvrir qu'un rival a déjà tout dérobé. | renard
