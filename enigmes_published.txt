@@ -33,3 +33,4 @@
 2026-12-20 | le paradoxe de l'inspection | pourquoi le bus semble toujours long à venir
 2026-12-22 | dix piles de suite | une série qui paraît truquée et ne l'est pas
 2026-12-23 | le paradoxe des anniversaires | combien de personnes pour 50 % de chances
+2026-12-24 | l'âne de Buridan | deux bottes de foin identiques
