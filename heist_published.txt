@@ -35,3 +35,4 @@
 2026-12-22 | Le braquage du faux tableau invisible | Le Renard dérobe une toile sous les yeux de la police. | renard
 2026-12-23 | Le Renard braque la tour vide | Au sommet d'une tour de verre réputée imprenable, le Renard et Biscuit ouvrent le coffre secret pour découvrir qu'un rival a déjà tout dérobé. | renard
 2026-12-24 | Le Renard braque la banque du chaton | Le Renard dévalise une banque de quartier en suivant les indications d'un mystérieux informateur qui s'avère être Biscuit. | renard
+2026-12-25 | Le Renard braque le fourgon sans toucher la porte | L'inspecteur Mouchoir blinde un transporteur de fonds jusqu'au moindre écrou, mais oublie la trappe de vidange. | renard
