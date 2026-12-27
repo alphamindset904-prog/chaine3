@@ -36,3 +36,4 @@
 2026-12-24 | l'âne de Buridan | deux bottes de foin identiques
 2026-12-25 | la feuille pliée 42 fois | l'épaisseur qui atteint la Lune
 2026-12-26 | le générateur aléatoire | un ordinateur peut-il tirer au hasard
+2026-12-27 | le vaisseau de Bell | une corde entre deux fusées
