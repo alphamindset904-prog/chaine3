@@ -40,3 +40,4 @@
 2026-12-27 | Le braquage suspendu au rétroviseur | Le Renard dérobe le coffre d'un convoi blindé mais rate le départ. | mouchoir
 2026-12-29 | Le braquage bloqué par une pancarte | Cernés dans une banque de quartier par l'Inspecteur Mouchoir, le Renard et Biscuit s'échappent grâce à une pancarte retournée. | renard
 2026-12-30 | Le Renard dévalise l'Express doré en pleine nuit | Le Renard et Biscuit s'emparent d'un wagon d'or dans un train lancé à pleine vitesse, mais le butin réserve une surprise. | renard
+2026-12-31 | Le braquage de la bijouterie aux coffres vides | Le Renard s'attaque à la plus grande bijouterie mais trouve le coffre déjà vide. | mouchoir
