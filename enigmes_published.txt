@@ -41,3 +41,4 @@
 2026-12-29 | le problème des neuf points | les relier en quatre traits
 2026-12-30 | la régression vers la moyenne | pourquoi les félicitations semblent inutiles
 2026-12-31 | le paradoxe de la taille des classes | pourquoi les classes semblent toujours pleines
+2027-01-01 | le gorille invisible | l'expérience de Simons et Chabris
